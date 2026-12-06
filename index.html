@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>AQUAPULSE — Wave Energy Technology</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Demo notice bar (remove single element before production handover) -->
+  <div class="demo-ribbon" id="demoRibbon">
+    <span class="demo-ribbon__code">DEMO</span>
+    <span data-i18n="demoNotice">Концепция для Совета директоров · Логотип, домен и расчётные коэффициенты калибруются на этапе интеграции</span>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-grid">
+      <a href="#hero" class="brand" aria-label="AQUAPULSE">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" stroke="#000023" stroke-width="1.6"/>
+          <path d="M5.5 13C7.5 10 10 10 12 13C14 16 16.5 16 18.5 13" stroke="#005FFF" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__text">AQUAPULSE</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#technology" data-i18n="navTech">Технология</a>
+        <a href="#prototype" data-i18n="navProto">Цифровой прототип</a>
+        <a href="#economics" data-i18n="navEcon">Экономика</a>
+        <a href="#patent" data-i18n="navPatent">Патент PCT</a>
+        <a href="#markets" data-i18n="navMarkets">Рынки</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="#contact" class="header-cta">
+          <span data-i18n="navCta">Связаться</span>
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INSET FULL-BLEED PHOTOGRAPHIC HERO -->
+    <section class="hero-band" id="hero">
+      <div class="wrap">
+        <div class="hero-frame">
+          <img
+            src="assets/hero-wave.jpg"
+            alt="Offshore wave energy converter operating in deep ocean swell"
+            class="hero-media"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+          <div class="hero-inner">
+            <h1 class="title-display" data-i18n="heroTitle">
+              Волновая энергия со средним КПД 89%
+            </h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              Непрерывная промышленная генерация 24/7. Запатентованная система прямого преобразования энергии океана с окупаемостью вложений за 12 месяцев.
+            </p>
+            <div class="hero-actions">
+              <a href="#prototype" class="btn btn--light" data-i18n="heroBtnProto">Запустить 3D-прототип</a>
+              <a href="#economics" class="btn btn--outline-light" data-i18n="heroBtnEcon">Инвестиционная модель</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. EDITORIAL STATEMENT & EFFICIENCY COMPARISON -->
+    <section class="section section--first" id="technology">
+      <div class="wrap">
+        <div class="two-col intro-split">
+          <h2 class="title-large" data-i18n="techStatement">
+            Плотность энергии океана в 800 раз выше воздуха — без простоев от погоды.
+          </h2>
+          <div class="intro-split__right">
+            <p class="lead-copy" data-i18n="techLead">
+              Ветрогенераторы и солнечные панели ограничены прерывистостью и теряют до 70–80% потенциала. Наша запатентованная кинематическая схема захватывает вертикальный подъём и горизонтальный сдвиг волны одновременно, обеспечивая средний КПД 89%.
+            </p>
+            <a href="#prototype" class="btn btn--navy" data-i18n="techBtn">Проверить в 3D-симуляторе</a>
+          </div>
+        </div>
+
+        <div class="two-col feature-split">
+          <div class="media-box media-4x3">
+            <img
+              src="assets/module-hardware.jpg"
+              alt="Precision hydromechanical wave power take-off cutaway"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="feature-copy">
+            <h3 class="title-medium" data-i18n="compTitle">Сравнение эффективности генерации</h3>
+            <p class="body-muted" data-i18n="compDesc">
+              Реальный коэффициент преобразования первичного потока в сетевую электроэнергию при круглогодичной эксплуатации.
+            </p>
+
+            <div class="datasheet">
+              <div class="datasheet__row datasheet__row--highlight">
+                <div class="datasheet__top">
+                  <span class="datasheet__name" data-i18n="compWave">Волновой генератор AQUAPULSE</span>
+                  <span class="datasheet__val mono">89%</span>
+                </div>
+                <div class="datasheet__bar"><span style="width: 89%"></span></div>
+                <p class="datasheet__note" data-i18n="compWaveNote">Работа 24/7, двухосевой захват волны, штормовое демпфирование до 8 м.</p>
+              </div>
+
+              <div class="datasheet__row">
+                <div class="datasheet__top">
+                  <span class="datasheet__name" data-i18n="compWind">Промышленный ветрогенератор</span>
+                  <span class="datasheet__val mono">28%</span>
+                </div>
+                <div class="datasheet__bar datasheet__bar--muted"><span style="width: 28%"></span></div>
+                <p class="datasheet__note" data-i18n="compWindNote">Зависимость от скорости ветра, остановка при штиле и критических порывах.</p>
+              </div>
+
+              <div class="datasheet__row">
+                <div class="datasheet__top">
+                  <span class="datasheet__name" data-i18n="compSolar">Солнечные электростанции (PV)</span>
+                  <span class="datasheet__val mono">22%</span>
+                </div>
+                <div class="datasheet__bar datasheet__bar--muted"><span style="width: 22%"></span></div>
+                <p class="datasheet__note" data-i18n="compSolarNote">Только дневная генерация, потери на облачность, огромная площадь отчуждения.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERACTIVE 3D WEBGL DIGITAL PROTOTYPE -->
+    <section class="section" id="prototype">
+      <div class="wrap">
+        <div class="two-col">
+          <h2 class="title-large" data-i18n="protoTitle">Цифровой прототип: погружение в реальную физику волны</h2>
+          <p class="lead-copy" data-i18n="protoLead">
+            Переключайте три состояния моря и свободно вращайте 3D-сцену, чтобы оценить динамику установки и разницу выработки энергии в реальном времени.
+          </p>
+        </div>
+
+        <div class="proto-shell">
+          <div class="proto-viewport" id="protoViewport">
+            <div id="webglMount" class="webgl-mount"></div>
+
+            <div class="proto-hud">
+              <div class="proto-hud__left">
+                <span class="proto-pill mono" id="hudModeLabel">РЕЖИМ: СРЕДНЯЯ ВОЛНА (2–3 М)</span>
+                <div class="cam-presets" role="group" aria-label="Camera views">
+                  <button type="button" class="cam-btn is-active" data-cam="overview" data-i18n="camOverview">Обзор 3/4</button>
+                  <button type="button" class="cam-btn" data-cam="closeup" data-i18n="camCloseup">Гидроузел</button>
+                  <button type="button" class="cam-btn" data-cam="horizon" data-i18n="camHorizon">Уровень воды</button>
+                </div>
+              </div>
+              <span class="proto-hint" data-i18n="protoDrag">ЛКМ — вращать · Колесо/кнопки — ракурс</span>
+            </div>
+
+            <div class="proto-switcher" role="tablist" aria-label="Sea state regimes">
+              <button type="button" class="sea-btn" data-mode="calm">
+                <span class="sea-btn__title" data-i18n="modeCalm">Штиль</span>
+                <span class="sea-btn__range mono" data-i18n="modeCalmSub">волна до 1 м</span>
+              </button>
+              <button type="button" class="sea-btn is-active" data-mode="medium">
+                <span class="sea-btn__title" data-i18n="modeMed">Средняя волна</span>
+                <span class="sea-btn__range mono" data-i18n="modeMedSub">волна 2–3 м</span>
+              </button>
+              <button type="button" class="sea-btn" data-mode="storm">
+                <span class="sea-btn__title" data-i18n="modeStorm">Высокая волна</span>
+                <span class="sea-btn__range mono" data-i18n="modeStormSub">волна 4–8 м</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="proto-spec">
+            <div class="proto-spec__header">
+              <h3 class="title-small" data-i18n="teleTitle">Инженерный расчёт</h3>
+              <span class="mono spec-unit" data-i18n="teleUnit">1 модуль</span>
+            </div>
+
+            <dl class="spec-dl">
+              <div class="spec-dl__row">
+                <dt data-i18n="telePower">Мгновенная мощность</dt>
+                <dd class="mono" id="telePower">420 кВт</dd>
+              </div>
+              <div class="spec-dl__row">
+                <dt data-i18n="teleAnnual">Годовая выработка</dt>
+                <dd class="mono" id="teleAnnual">3 680 МВт·ч</dd>
+              </div>
+              <div class="spec-dl__row">
+                <dt data-i18n="teleEff">КПД преобразования</dt>
+                <dd class="mono text-blue" id="teleEff">89.2%</dd>
+              </div>
+              <div class="spec-dl__row">
+                <dt data-i18n="teleDelta">Прирост энергии к штилю</dt>
+                <dd class="mono" id="teleDelta">+342%</dd>
+              </div>
+              <div class="spec-dl__row">
+                <dt data-i18n="teleAmp">Вертикальный ход</dt>
+                <dd class="mono" id="teleAmp">2.5 м</dd>
+              </div>
+            </dl>
+
+            <div class="load-block">
+              <div class="load-block__head">
+                <span data-i18n="teleLoad">Загрузка турбины</span>
+                <span class="mono" id="teleLoadPct">74%</span>
+              </div>
+              <div class="load-track">
+                <div class="load-fill" id="teleLoadBar" style="width: 74%"></div>
+              </div>
+            </div>
+
+            <p class="spec-note" id="teleNote" data-i18n="teleNoteMed">
+              Оптимальный крейсерский режим: стабильная синусоида волны 2–3 м даёт максимальный крутящий момент.
+            </p>
+            <p class="spec-footnote" data-i18n="teleSlotNote">
+              * Готовый 3D-контейнер поддерживает прямую подмену на видео-рендер заказчика (.mp4) и CAD/GLB-модель от инженера.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ECONOMICS & 1-YEAR PAYBACK -->
+    <section class="section" id="economics">
+      <div class="wrap">
+        <div class="two-col">
+          <h2 class="title-large" data-i18n="econTitle">Экономика проекта и окупаемость за 12 месяцев</h2>
+          <p class="lead-copy" data-i18n="econLead">
+            Высокий КПД 89% при нулевой топливной составляющей кратно снижает себестоимость киловатт-часа и обеспечивает возврат капитала в течение первого года эксплуатации.
+          </p>
+        </div>
+
+        <!-- 3-Column Metrics Showcase -->
+        <dl class="metrics-trio">
+          <div class="metric-item">
+            <dd class="metric-number">89%</dd>
+            <dt data-i18n="m1Label">Средний КПД преобразования волновой энергии в сетевой ток</dt>
+          </div>
+          <div class="metric-item">
+            <dd class="metric-number">$0.018</dd>
+            <dt data-i18n="m2Label">Расчётная себестоимость 1 кВт·ч (LCOE) при промышленной серии</dt>
+          </div>
+          <div class="metric-item">
+            <dd class="metric-number">~12 <span class="metric-unit" data-i18n="m3Unit">мес</span></dd>
+            <dt data-i18n="m3Label">Прогнозируемый срок полной окупаемости вложений</dt>
+          </div>
+        </dl>
+
+        <div class="calc-panel">
+          <div class="calc-panel__top">
+            <div>
+              <label for="unitSlider" class="calc-label" data-i18n="calcScale">Масштаб прибрежной станции (количество модулей)</label>
+              <p class="calc-sub" data-i18n="calcDisclaimer">
+                * Ориентировочные значения — все финансовые коэффициенты вынесены в единый конфиг для детальной подстановки цифр инженером и финансовым отделом.
+              </p>
+            </div>
+            <div class="calc-counter">
+              <span class="metric-number mono" id="unitCountDisplay">5</span>
+            </div>
+          </div>
+
+          <input type="range" id="unitSlider" min="1" max="20" value="5" class="range-slider" />
+
+          <div class="calc-results">
+            <div class="calc-cell">
+              <span class="calc-cell__k" data-i18n="calcCapex">Ориентир CAPEX</span>
+              <span class="calc-cell__v mono" id="calcCapex">$1 250 000</span>
+            </div>
+            <div class="calc-cell">
+              <span class="calc-cell__k" data-i18n="calcOutput">Годовая выработка</span>
+              <span class="calc-cell__v mono" id="calcOutput">18 400 МВт·ч</span>
+            </div>
+            <div class="calc-cell">
+              <span class="calc-cell__k" data-i18n="calcRev">Годовой денежный поток</span>
+              <span class="calc-cell__v mono text-blue" id="calcRev">$1 380 000</span>
+            </div>
+            <div class="calc-cell">
+              <span class="calc-cell__k" data-i18n="calcPayback">Окупаемость</span>
+              <span class="calc-cell__v mono" id="calcPayback">10.9 мес</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PATENT PROTECTION (PCT) -->
+    <section class="section" id="patent">
+      <div class="wrap two-col patent-split">
+        <div>
+          <h2 class="title-large" data-i18n="patTitle">Международная патентная защита PCT</h2>
+          <p class="lead-copy" data-i18n="patLead">
+            Ключевые конструктивные и кинематические решения защищены международной патентной заявкой по договору PCT (Patent Cooperation Treaty), гарантирующей правовой приоритет более чем в 150 государствах.
+          </p>
+        </div>
+
+        <dl class="hairline-list">
+          <div class="hairline-list__row">
+            <dt data-i18n="patStatusK">Статус охраны</dt>
+            <dd class="mono" data-i18n="patStatusV">Международная фаза PCT</dd>
+          </div>
+          <div class="hairline-list__row">
+            <dt data-i18n="patScopeK">Территориальный охват</dt>
+            <dd class="mono" data-i18n="patScopeV">150+ юрисдикций WIPO</dd>
+          </div>
+          <div class="hairline-list__row">
+            <dt data-i18n="patObjectK">Защищённые узлы</dt>
+            <dd class="mono" data-i18n="patObjectV">Кинематика захвата волны + блок преобразования</dd>
+          </div>
+          <div class="hairline-list__row">
+            <dt data-i18n="patAuditK">Due Diligence</dt>
+            <dd class="mono" data-i18n="patAuditV">Полный пакет документов под NDA</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 6. INTERNATIONAL MARKETS & OFFSHORE ARRAY -->
+    <section class="section" id="markets">
+      <div class="wrap">
+        <div class="two-col">
+          <h2 class="title-large" data-i18n="mktTitle">Международные рынки и доступные территории</h2>
+          <p class="lead-copy" data-i18n="mktLead">
+            Масштабируемая морская архитектура готова к развёртыванию в ключевых прибрежных регионах с высокой плотностью волнового потока.
+          </p>
+        </div>
+
+        <div class="markets-showcase">
+          <div class="media-box media-16x9">
+            <img
+              src="assets/offshore-array.jpg"
+              alt="Aerial view of coastal wave energy power array"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="markets-interactive">
+            <div class="region-tabs" role="tablist">
+              <button type="button" class="region-tab is-active" data-region="europe">
+                <span data-i18n="regEu">Северная Европа и Атлантика</span>
+                <span class="mono">35–65 kW/m</span>
+              </button>
+              <button type="button" class="region-tab" data-region="mena">
+                <span data-i18n="regMena">Ближний Восток (MENA)</span>
+                <span class="mono">15–30 kW/m</span>
+              </button>
+              <button type="button" class="region-tab" data-region="apac">
+                <span data-i18n="regApac">Азиатско-Тихоокеанский регион</span>
+                <span class="mono">30–55 kW/m</span>
+              </button>
+              <button type="button" class="region-tab" data-region="americas">
+                <span data-i18n="regAm">Северная и Южная Америка</span>
+                <span class="mono">40–70 kW/m</span>
+              </button>
+            </div>
+
+            <div class="region-info">
+              <div class="region-info__head">
+                <h3 class="title-small" id="marketRegionTitle">Северная Европа и Атлантика</h3>
+                <span class="region-badge mono" id="marketStatusBadge" data-i18n="statusOpen">Открыта к партнёрству</span>
+              </div>
+              <p class="region-countries mono" id="marketCountries">
+                Великобритания, Норвегия, Ирландия, Португалия, Испания, Франция
+              </p>
+              <p class="body-muted" id="marketSummary">
+                Высокая среднегодовая плотность волнового потока в Северном море и Атлантике. Программы декарбонизации и промышленные тарифы обеспечивают быструю окупаемость.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RIGHTS HOLDER & 8. INVESTOR CONTACT (MIDNIGHT NAVY FOOTER BAND) -->
+    <section class="navy-band" id="contact">
+      <div class="wrap two-col closing-split">
+        <div class="holder-col">
+          <h2 class="title-large text-white" data-i18n="holdTitle">Правообладатель и стратегическое партнёрство</h2>
+          <p class="lead-copy text-white-muted" data-i18n="holdText">
+            Инженерная концепция, патентная база PCT и результаты испытаний принадлежат автору технологии и команде R&amp;D. Мы открыты к диалогу с институциональными инвесторами, энергетическими компаниями и государственными фондами по вопросам внедрения и территориального лицензирования.
+          </p>
+
+          <dl class="hairline-list hairline-list--dark">
+            <div class="hairline-list__row">
+              <dt data-i18n="holdNameK">Правообладатель</dt>
+              <dd class="mono" data-i18n="holdNameV">Wave Energy R&amp;D Group</dd>
+            </div>
+            <div class="hairline-list__row">
+              <dt data-i18n="holdFormatK">Формат взаимодействия</dt>
+              <dd class="mono" data-i18n="holdFormatV">Инвестиции / Территориальные лицензии</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="investor-form" id="contactForm">
+          <h3 class="title-small text-white" data-i18n="formTitle">Запрос презентации и переговоров</h3>
+
+          <div class="field">
+            <label for="fName" data-i18n="formName">Имя и организация</label>
+            <input id="fName" type="text" required placeholder="Alex Mercer / Horizon Energy Fund" />
+          </div>
+
+          <div class="field">
+            <label for="fEmail" data-i18n="formEmail">Корпоративный Email</label>
+            <input id="fEmail" type="email" required placeholder="partner@fund.com" />
+          </div>
+
+          <div class="field">
+            <label for="fRegion" data-i18n="formRegion">Интересующая территория</label>
+            <select id="fRegion">
+              <option value="europe" data-i18n="regEu">Северная Европа и Атлантика</option>
+              <option value="mena" data-i18n="regMena">Ближний Восток (MENA)</option>
+              <option value="apac" data-i18n="regApac">Азиатско-Тихоокеанский регион</option>
+              <option value="americas" data-i18n="regAm">Северная и Южная Америка</option>
+              <option value="global" data-i18n="regGlobal">Глобальное партнёрство</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="fMsg" data-i18n="formMsg">Комментарий</label>
+            <textarea id="fMsg" rows="3" placeholder="..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--light btn--full" data-i18n="formSubmit">Направить запрос</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <footer class="wrap footer-bottom">
+        <span>© 2026 AQUAPULSE Wave Energy Technology</span>
+        <span class="mono" data-i18n="footerNote">Investor Presentation · PCT Protected</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="app.js"></script>
+  <script src="ocean3d.js"></script>
+</body>
+</html>

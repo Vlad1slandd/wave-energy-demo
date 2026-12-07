@@ -117,7 +117,7 @@ const I18N = {
     navTech: 'Технология',
     navProto: 'Цифровой прототип',
     navEcon: 'Экономика',
-    navPatent: 'Патент PCT',
+    navSpecs: 'ТТХ',
     navMarkets: 'Рынки',
     navCta: 'Связаться',
     heroTitle: 'Волновая энергия со средним КПД 89%',
@@ -128,7 +128,9 @@ const I18N = {
     techStatement: 'Плотность энергии океана в 800 раз выше воздуха — без простоев от погоды.',
     techLead:
       'Ветрогенераторы и солнечные панели ограничены прерывистостью и теряют до 70–80% потенциала. Наша запатентованная кинематическая схема захватывает вертикальный подъём и горизонтальный сдвиг волны одновременно, обеспечивая средний КПД 89%.',
+    techShortNote: 'Без топливных затрат и сезонных простоев — генерация идёт круглосуточно.',
     techBtn: 'Проверить в 3D-симуляторе',
+    techMoreBtn: 'Паспорт узла',
     compTitle: 'Сравнение эффективности генерации',
     compDesc: 'Реальный коэффициент преобразования первичного потока в сетевую электроэнергию при круглогодичной эксплуатации.',
     compWave: 'Волновой генератор AQUAPULSE',
@@ -158,6 +160,7 @@ const I18N = {
     teleDelta: 'Прирост энергии к штилю',
     teleAmp: 'Вертикальный ход',
     teleLoad: 'Загрузка турбины',
+    teleSubHead: 'Характер режима',
     teleNoteCalm: 'Режим малых колебаний: система поддерживает стабильную базовую генерацию при минимальной зыби.',
     teleNoteMed: 'Оптимальный крейсерский режим: стабильная синусоида волны 2–3 м даёт максимальный крутящий момент.',
     teleNoteStorm: 'Штормовой режим: активное демпфирование защищает узел и удерживает турбину на пиковой отдаче.',
@@ -210,6 +213,8 @@ const I18N = {
     formMsg: 'Комментарий',
     formSubmit: 'Направить запрос',
     formSent: 'Запрос зафиксирован (в демонстрационной версии серверная отправка отключена).',
+    footNav: 'Разделы',
+    footLegal: 'Правовая база',
     footerNote: 'Investor Presentation · PCT Protected'
   },
   en: {
@@ -217,7 +222,7 @@ const I18N = {
     navTech: 'Technology',
     navProto: 'Digital Prototype',
     navEcon: 'Economics',
-    navPatent: 'PCT Patent',
+    navSpecs: 'Specs',
     navMarkets: 'Markets',
     navCta: 'Contact',
     heroTitle: 'Wave Energy at 89% Average Efficiency',
@@ -228,7 +233,9 @@ const I18N = {
     techStatement: 'Ocean energy density is 800× higher than air — with zero weather downtime.',
     techLead:
       'Wind turbines and solar arrays suffer from intermittency, losing 70–80% of theoretical capacity. Our patented dual-axis kinematics capture vertical heave and horizontal surge simultaneously at 89% average efficiency.',
+    techShortNote: 'Zero fuel cost and zero seasonal downtime — baseload power runs 24/7.',
     techBtn: 'Inspect 3D Simulator',
+    techMoreBtn: 'Engineering Specs',
     compTitle: 'Generation Efficiency Benchmark',
     compDesc: 'Real-world conversion ratio from primary energy flow to grid electricity across year-round operation.',
     compWave: 'AQUAPULSE Wave Generator',
@@ -258,6 +265,7 @@ const I18N = {
     teleDelta: 'Gain vs Calm Baseline',
     teleAmp: 'Vertical Stroke',
     teleLoad: 'Turbine Load',
+    teleSubHead: 'Regime Behavior',
     teleNoteCalm: 'Low-swell mode: sustains steady baseload output even under minimal surface movement.',
     teleNoteMed: 'Optimal cruising regime: consistent 2–3 m wave period delivers peak mechanical torque.',
     teleNoteStorm: 'Storm regime: active hydraulic damping keeps the turbine within safe limits at peak yield.',
@@ -310,6 +318,8 @@ const I18N = {
     formMsg: 'Notes',
     formSubmit: 'Submit Inquiry',
     formSent: 'Inquiry recorded (server submission disabled in demo preview).',
+    footNav: 'Sections',
+    footLegal: 'IP & Legal',
     footerNote: 'Investor Presentation · PCT Protected'
   }
 };

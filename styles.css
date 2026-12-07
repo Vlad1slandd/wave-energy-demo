@@ -9,9 +9,9 @@
   --line: #e5e5e5;
   --line-dark: rgba(255, 255, 255, 0.16);
 
-  --font-display: 'Space Grotesk', system-ui, sans-serif;
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Instrument Sans', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
 
   --radius: 6px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -318,6 +318,23 @@ img {
 
 .btn--navy:hover {
   background: #141645;
+}
+
+.btn--outline-navy {
+  background: transparent;
+  border-color: var(--navy);
+  color: var(--navy);
+}
+
+.btn--outline-navy:hover {
+  background: var(--surface);
+}
+
+.sub-kicker {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
 }
 
 /* 1. Hero */
@@ -1011,12 +1028,28 @@ img {
   margin-top: 64px;
   padding-top: 24px;
   border-top: 1px solid var(--line-dark);
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
   font-size: 13px;
   color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.footer-col a:hover {
+  color: var(--white);
 }
 
 /* Responsive */

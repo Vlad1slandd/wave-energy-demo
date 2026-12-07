@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
   <title>AQUAPULSE — Wave Energy Technology</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Sans:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -28,10 +29,10 @@
       </a>
 
       <nav class="main-nav" aria-label="Primary">
-        <a href="#technology" data-i18n="navTech">Технология</a>
+        <a href="technology.html" data-i18n="navTech">Технология</a>
         <a href="#prototype" data-i18n="navProto">Цифровой прототип</a>
         <a href="#economics" data-i18n="navEcon">Экономика</a>
-        <a href="#patent" data-i18n="navPatent">Патент PCT</a>
+        <a href="technology.html#specs" data-i18n="navSpecs">ТТХ</a>
         <a href="#markets" data-i18n="navMarkets">Рынки</a>
       </nav>
 
@@ -88,7 +89,11 @@
             <p class="lead-copy" data-i18n="techLead">
               Ветрогенераторы и солнечные панели ограничены прерывистостью и теряют до 70–80% потенциала. Наша запатентованная кинематическая схема захватывает вертикальный подъём и горизонтальный сдвиг волны одновременно, обеспечивая средний КПД 89%.
             </p>
-            <a href="#prototype" class="btn btn--navy" data-i18n="techBtn">Проверить в 3D-симуляторе</a>
+            <p class="body-muted" data-i18n="techShortNote">Без топливных затрат и сезонных простоев — генерация идёт круглосуточно.</p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="#prototype" class="btn btn--navy" data-i18n="techBtn">Проверить в 3D-симуляторе</a>
+              <a href="technology.html" class="btn btn--outline-navy" data-i18n="techMoreBtn">Паспорт узла</a>
+            </div>
           </div>
         </div>
 
@@ -221,6 +226,7 @@
               </div>
             </div>
 
+            <h4 class="sub-kicker" data-i18n="teleSubHead">Характер режима</h4>
             <p class="spec-note" id="teleNote" data-i18n="teleNoteMed">
               Оптимальный крейсерский режим: стабильная синусоида волны 2–3 м даёт максимальный крутящий момент.
             </p>
@@ -438,8 +444,18 @@
       </div>
 
       <footer class="wrap footer-bottom">
-        <span>© 2026 AQUAPULSE Wave Energy Technology</span>
-        <span class="mono" data-i18n="footerNote">Investor Presentation · PCT Protected</span>
+        <div class="footer-col">
+          <h4>AQUAPULSE</h4>
+          <span>© 2026 Wave Energy Technology</span>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footNav">Разделы</h4>
+          <a href="technology.html" data-i18n="navSpecs">ТТХ и архитектура</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footLegal">Правовая база</h4>
+          <span class="mono" data-i18n="footerNote">Investor Presentation · PCT Protected</span>
+        </div>
       </footer>
     </section>
   </main>

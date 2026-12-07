@@ -613,10 +613,10 @@
   pistonAssembly.add(mainShaft);
 
   const ptoCollar = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.36, 0.28, 28), anodizedSlateMat);
-  ptoCollar.position.y = 2.7;
+  ptoCollar.position.y = 3.0;
   pistonAssembly.add(ptoCollar);
 
-  [2.56, 2.84].forEach((cy) => {
+  [2.86, 3.14].forEach((cy) => {
     const clampRing = new THREE.Mesh(new THREE.CylinderGeometry(0.37, 0.37, 0.04, 28), chromeSteelMat);
     clampRing.position.y = cy;
     pistonAssembly.add(clampRing);
@@ -805,8 +805,8 @@
     buoyGroup.rotation.x = Math.atan(slopeZ) * 0.52;
     oceanUniforms.uBuoyPos.value.set(buoyGroup.position.x, buoyGroup.position.y, buoyGroup.position.z);
 
-    // Telescoping piston stroke reacts inversely to hull heave
-    pistonAssembly.position.y = -centerY * 0.35;
+    // Telescoping piston stroke reacts inversely to hull heave, clamped clear of turbine & upper deck
+    pistonAssembly.position.y = Math.max(-0.22, Math.min(0.26, -centerY * 0.25));
 
     // Spin turbine impeller, radar bar, anemometer, and pulse marine beacon
     rotorGroup.rotation.y += dt * (1.8 + smoothSpeed * 2.5);
